@@ -84,6 +84,14 @@ Spaces, commas and `&` in file names are fine.
 
 
 ## Deploy
+
+Run these commands from the website's document root on Hostinger, typically
+`~/domains/sararepeater.com/public_html`. Confirm the path in hPanel or check
+that it contains the live site's `index.php` before proceeding.
+
+The commands delete any existing `SARA-website.BAK` directory and overwrite
+matching live files in the document root.
+
 ```aiignore
 rm -rf SARA-website.BAK
 mv SARA-website SARA-website.BAK
