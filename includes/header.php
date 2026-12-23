@@ -14,6 +14,7 @@ $extraHead = $extraHead ?? '';
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
 
     <?php echo $extraHead; ?>
+    <script type="module" src="/analytics.js"></script>
 </head>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-YYVJCY1FT4"></script>

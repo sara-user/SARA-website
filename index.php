@@ -113,7 +113,7 @@ $picnicSlugs  = sara_event_slugs('picnic');
                                 </thead>
                                 <tbody>
                                 <tr>
-                                    <td><a href="https://w9src.org" target="_blank" title="STARS">STARS general net</a></td>
+                                    <td><a href="https://w9src.org" target="_blank" title="STARS">STARS General Net</a></td>
                                     <td>Saturday</td>
                                     <td>7PM</td>
                                 </tr>
@@ -123,7 +123,7 @@ $picnicSlugs  = sara_event_slugs('picnic');
                                     <td>7PM</td>
                                 </tr>
                                 <tr>
-                                    <td><a href="https://www.hamfesters.org" target="_blank" title="Hamfesters Radio Club">Hamfesters weekly net</a></td>
+                                    <td><a href="https://www.hamfesters.org" target="_blank" title="Hamfesters Radio Club">Hamfesters</a></td>
                                     <td>Monday</td>
                                     <td>9PM</td>
                                 </tr>
